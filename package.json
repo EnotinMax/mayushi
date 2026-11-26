@@ -1,0 +1,53 @@
+{
+  "name": "opencode-mayushi",
+  "version": "1.2.0",
+  "description": "Mayushi — custom notification sound for OpenCode Desktop",
+  "author": "EnotinTECH",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/EnotinMax/mayushi.git"
+  },
+  "homepage": "https://github.com/EnotinMax/mayushi#readme",
+  "engines": {
+    "node": ">=20"
+  },
+  "type": "module",
+  "keywords": [
+    "opencode",
+    "opencode-plugin",
+    "opencode-desktop",
+    "gui-plugin",
+    "sound",
+    "notifications"
+  ],
+  "exports": {
+    ".": "./src/index.ts",
+    "./gui-experimental": "./dist/gui-experimental.cjs"
+  },
+  "files": [
+    "src",
+    "dist",
+    "assets",
+    "CREDITS.md"
+  ],
+  "scripts": {
+    "prebuild": "node scripts/gen-preset-sounds.mjs && node scripts/gen-branding.mjs",
+    "build": "vite build",
+    "predev": "node scripts/gen-preset-sounds.mjs && node scripts/gen-branding.mjs",
+    "dev": "vite build --watch",
+    "typecheck": "tsc --noEmit",
+    "prepublishOnly": "npm run build"
+  },
+  "dependencies": {
+    "@opencode/plugin": "^2.2.5"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "electron": "^45.0.0",
+    "solid-js": "^1.9.0",
+    "typescript": "^7.0.0",
+    "vite": "^8.0.0",
+    "vite-plugin-solid": "^2.11.0"
+  }
+}

@@ -1,0 +1,25 @@
+// English is the base locale: every key must be present here.
+// OpenCode fills any key missing from another locale with this text.
+export const en = {
+  title: "Mayushi",
+  author: "by EnotinTECH",
+  "settings.description": "Replace OpenCode's notification sound with your own audio file.",
+  "settings.section": "Sound",
+  "settings.default": "Default sound",
+  "settings.custom": "Custom file",
+  "settings.inherit": "Same as default",
+  "settings.event.complete": "Session complete",
+  "settings.event.error": "Error",
+  "settings.event.permission": "Permission request",
+  "settings.path": "Sound file path",
+  "settings.path.description": "Used when Custom file is selected in the list above.",
+  "settings.path.placeholder": "/path/to/sound.mp3",
+  "settings.pick": "Choose file",
+  "settings.test": "Test",
+  "settings.enabled": "Use custom sound",
+  "settings.enabled.description": "Turn off to return to the default notification sound.",
+  "settings.error": "Could not load the sound file:",
+  "toast.test.ok": "Mayushi: sound played",
+  "toast.test.fail": "Mayushi: could not play sound",
+  "command.test": "Mayushi: test notification sound",
+}

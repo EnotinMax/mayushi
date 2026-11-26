@@ -1,0 +1,25 @@
+// Russian is used only when OpenCode's interface language is Russian.
+// Any missing key falls back to the English base locale.
+export const ru = {
+  title: "Mayushi",
+  author: "by EnotinTECH",
+  "settings.description": "Заменяет звук уведомлений OpenCode на ваш собственный",
+  "settings.section": "Звук",
+  "settings.default": "Общий звук",
+  "settings.custom": "Свой файл",
+  "settings.inherit": "Как общий",
+  "settings.event.complete": "Завершение сессии",
+  "settings.event.error": "Ошибка",
+  "settings.event.permission": "Запрос разрешения",
+  "settings.path": "Путь к звуковому файлу",
+  "settings.path.description": "Используется, если в списке выше выбран «Свой файл».",
+  "settings.path.placeholder": "/путь/к/sound.mp3",
+  "settings.pick": "Выбрать файл",
+  "settings.test": "Тест",
+  "settings.enabled": "Использовать свой звук",
+  "settings.enabled.description": "Отключите, чтобы вернуть стандартный звук уведомления.",
+  "settings.error": "Не удалось загрузить звуковой файл:",
+  "toast.test.ok": "Mayushi: звук воспроизведён",
+  "toast.test.fail": "Mayushi: не удалось воспроизвести звук",
+  "command.test": "Mayushi: проверить звук уведомления",
+}
